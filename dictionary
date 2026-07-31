@@ -1,0 +1,9 @@
+dt = {"rollno" : "st-1","stname" : "abc","rank" : 1,"stname" : "def"}
+print(dt.keys())
+print(dt.values())
+print(dt.items())
+dt["emailid"] = "abc@gmail.com"
+print(dt)
+del(dt["mark"])
+dt["mark"]=95.87
+print(dt)

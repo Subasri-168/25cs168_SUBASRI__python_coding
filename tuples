@@ -1,0 +1,21 @@
+tuples=("python","flask","mongo db","django","html","python")
+print(tuples)
+print(tuples[2])
+tuples1 = tuples + ("css","java","script.js")
+print(tuples1)
+print(tuples)
+print(tuples[1:5])
+print(tuples[1:])
+print(tuples[:5])
+print(tuples[::-1])
+lst = list(tuples)
+lst.extend(["css","javascript"])
+tuples = tuple(lst)
+print(tuples)
+for tuple in tuples:
+    print(tuple)
+for t in range(len(tuples)):
+    print(tuples[0:len(tuples)])
+
+
+

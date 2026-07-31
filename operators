@@ -1,0 +1,36 @@
+x = 65
+y = 75
+print(x/y)
+print(x//y)
+print(x^y)
+
+
+print(2*3)
+print(2**3)
+
+
+print(True and False)
+print(True or False)
+
+
+I = [1,2,3,4,5]
+print(4 in I)
+print(35 not in I)
+
+
+lst = I
+print(lst == I)
+print(lst is I)
+print(lst is not I)
+
+
+print(I*3)
+
+
+a=2
+b=3
+print(a^b)
+print(a<<2)
+print(a>>2)
+
+

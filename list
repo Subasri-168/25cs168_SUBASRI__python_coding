@@ -1,0 +1,31 @@
+lst = [100,"welcome",12.34,True,"welcome"]
+print(lst)
+print(lst[2])
+print(lst[4])
+lst.append("python")
+print(lst)
+lst.insert(2,"list")
+print(lst)
+lst.remove("welcome")
+print(lst)
+lst.extend(["Flask","Mongo DB","Mysql"])
+print(lst)
+lst1=lst + ["selenium","react.js"]
+print(lst1)
+print(len(lst))
+print(lst[2])
+print(lst)
+print(lst.count("Flask"))
+print(lst[1:])
+print(lst[:5])
+print(lst[1:5])
+print(lst[::-1])
+
+
+
+
+
+
+
+
+

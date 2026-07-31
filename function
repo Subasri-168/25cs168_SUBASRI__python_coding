@@ -1,0 +1,41 @@
+def display():
+    print("welcome to python")
+display()
+def studentinfo(rollno,stname,rank):
+    print("Roll no:",rollno)
+    print("Name:",stname)
+    print("Rank:",rank)
+studentinfo(stname="abc",rank=1,rollno="st-1")
+
+
+def employeeData(empid,empname,sal=30000):
+    print("Employee id:",empid)
+    print("Employee name:",empname)
+    print("Salary:",sal)
+employeeData("emp-1","abc",40000)
+
+
+def data(*lst):
+    print(lst)
+data(10,20)
+data(30,40,50,60)
+
+
+def college_info(**info):
+    print(info)
+college_info(clg_name="ngp",dept="cse")
+
+
+def calc():
+    return 10+20
+res = calc()
+print(res)
+
+
+def book_info():
+    return "B-1","complete refrence of python",1500
+bookid,bookname,price=book_info()
+print(bookid,bookname,price)
+        
+        
+

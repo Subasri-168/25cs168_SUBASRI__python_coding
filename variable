@@ -1,0 +1,39 @@
+x = 5
+print(x)
+print(type(x))
+
+
+del(x)
+
+
+y = "python"
+print(y)
+print(type(y))
+
+
+l=m=n=80
+print(l,m,n)
+
+
+rno,stname,rank,mark = 101,"suba",1,85
+print(rno,stname,rank,mark)
+
+
+empid,empname,sal = 205,"george",40000
+print(empid,empname,sal)
+
+
+res=lambda d:d+2
+print(res(4))
+
+
+res = map(lambda x:x+100,[10,20,30,40,50])
+print(res)
+
+
+text = "hello world"
+print(text)
+
+
+text1="""welcome to python programming"""
+print(text1)

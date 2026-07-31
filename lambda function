@@ -1,0 +1,14 @@
+res = lambda x,y,z:x+y+z
+print(res(10,20,30))
+res1 = lambda st:st.upper()
+print(res1("python"))
+lst = ["python","html","css"]
+lst1 = []
+for x in lst:
+    lst.append(x.upper())
+print(lst1)
+lst2 = list(map(lambda st:st.upper,lst))
+print(lst2)
+lst=[95,92,96,97,88,86,92,78,93]
+result = list(filter(lambda x:x > 95,lst))
+print(result)

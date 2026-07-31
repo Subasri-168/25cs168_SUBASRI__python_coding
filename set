@@ -1,0 +1,16 @@
+st = {"python","mongo db","flask","html","python"}
+print(st)
+
+st1 = {"python","css","javascript","mongodb"}
+st2 = st.union(st1)
+print(st2)
+print(st1)
+st3 = st.intersection(st1)
+print(st3)
+st4 = st.difference(st1)
+print(st4)
+st5 = st.symmetric_difference(st1)
+print(st5)
+print(len(st))
+st.add("java")
+print(st)
